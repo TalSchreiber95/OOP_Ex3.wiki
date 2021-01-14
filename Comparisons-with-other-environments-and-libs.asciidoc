@@ -2,4 +2,4 @@
 
 ### This is our table of runtime comparisons:
 
-![alt text](<a href="https://ibb.co/m0dc0Q1"><img src="https://i.ibb.co/sCcVCLk/Table-of-runtime.jpg" alt="Table-of-runtime" border="0"></a>)
+![alt text](https://i.ibb.co/sCcVCLk/Table-of-runtime.jpg)
