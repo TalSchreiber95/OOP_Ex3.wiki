@@ -1,4 +1,4 @@
-# *********_GraphAlgo.py class methods:_*********
+# *********_GraphAlgo class methods:_*********
 
 ### >`def connected_component(id: int) -> list`
 * This method returns a list represents the Strongly Connected Component (SCC) that node 'id'
