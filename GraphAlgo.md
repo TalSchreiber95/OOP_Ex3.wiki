@@ -1,23 +1,15 @@
-# *********_DWGraph_Algo class methods:_*********
+# *********_GraphAlgo.py class methods:_*********
 
-### >`public directed_weighted_graph copy()` 
-* This method is using a deep copy constructor that was made in the DWGraph_DS class and return a deep copy of the graph.
+### >`def connected_component(id: int) -> list`
+* This method returns a list represents the Strongly Connected Component (SCC) that node 'id'
+belongs to. This method uses the Kosaraju's algorithm (Which traverses the graph, transposes all of the graph's edges and traverses it again).
 
-### >`public boolean isConnected()`
-* This method returns true iff there's a valid path from any node to every other.
-We do this by traversing the graph Breadt-First twice: 
-First time: Regular BFS traverse on the graph from vertex V
-Second time: Transpose all graph's edges and execute the same bfs from same vertex V.
-
-### >`public int shortestPathDist(int src, int dest)` 
-* Execute the *shortestPath(src, dest)* method to receive that relevant path from src to dest.
-Extract and return the required value which is the current weight of the 'dest' node.
-This is done by simply accessing the last element of the given list and calling element.getWeight().
-* 
-### >`public List<node_info> shortestPath(int src, int dest)` 
-* Traverse the current class graph Breadth-First inorder to find the shortest path from node 'src' to node 'dest'.
+### >`def shortest_path(id1: int, id2: int) -> tuple (float, list)` 
+* Traverse the current graph Breadth-First inorder to find the shortest path from node 'id1' to node 'id2'.
 This is done using a `Priority-Queue` data structure that prioritizes nodes by the lowest current path by weight.
 This method was implemented with inspiration from Dijkstra's algorithm.
+The method returns a tuple, which at index 0 contains the total distance from id1 to id2, and at index 1 contains the list 
+of nodes that are on the shortest path.
 <center> 
 <h3> Illustration of Dijkstra </h3>
 
@@ -25,6 +17,6 @@ This method was implemented with inspiration from Dijkstra's algorithm.
 
 </center>
 
-### >`public boolean save(String file)/load(String file)`
-* Save and load the graph into / from a file located in the path that 'file' represents
-This is done by Serializing and Deserializing graphs into json formats.
+### >`def load/save_from_json(file_name: str) -> bool`
+* Save or load the graph into / from a file located in the path that 'file_name' represents
+This is done by reading or writing into a file using a json format.
